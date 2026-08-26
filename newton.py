@@ -19,3 +19,6 @@ while abs(x_t - x_t_1) > .000000001:
     x_t_1 = x_t
     x_tp1 = newton(x_t)
     print(x_t)                
+
+
+# CHANGES
